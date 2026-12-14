@@ -1,0 +1,9 @@
+node_modules
+.next
+.next/**
+out
+coverage
+bun.lock
+*.tsbuildinfo
+convex/_generated
+public
